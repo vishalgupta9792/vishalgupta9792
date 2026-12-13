@@ -1,93 +1,158 @@
-# <div align="center">Hi 👋, I'm Vishal Gupta</div>
 
 <div align="center">
 
-### 💻 Full Stack Developer | MERN Stack | Scalable Web Applications
+# Hi 👋, I'm Vishal Gupta
 
-<img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;MERN+Stack+Specialist;Building+Scalable+Web+Apps;Clean+Code+Advocate;Always+Learning+New+Tech" />
+### 💻 Full Stack Developer | MERN Stack | Agentic AI Developer
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+Stack+Developer;Agentic+AI+Developer;LLMs+%7C+LangChain+%7C+LangGraph;Building+Intelligent+AI+Agents;Always+Learning+%26+Building" alt="Typing SVG" />
+
+<img src="https://komarev.com/ghpvc/?username=vishalgupta9792&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views" />
 
 </div>
 
 ---
 
-## 🚀 About Me  
+## 🚀 About Me
 
-I am a passionate Full Stack Developer focused on building scalable, secure, and performance-driven web applications.
+I'm a passionate **Full Stack Developer and Agentic AI Enthusiast** interested in building scalable web applications and intelligent AI-powered solutions.
 
-- 🔭 Working on MERN Stack Projects  
-- 🌱 Learning Advanced Backend & System Design  
-- 💡 Love solving real-world problems  
-- 🚀 Focused on production-ready applications  
+- 🔭 Building applications using MERN Stack
+- 🤖 Exploring Agentic AI and Generative AI
+- 🧠 Learning LLMs, LangChain and LangGraph
+- 🔗 Exploring Model Context Protocol (MCP)
+- ⚙️ Interested in AI Agents and Multi-Agent Systems
+- 💡 Love solving real-world problems through technology
+- 🚀 Focused on scalable applications and intelligent automation
 
 ---
 
-## 🛠️ Tech Stack  
+## 🛠️ Tech Stack
 
-### 👨‍💻 Frontend  
+### 💻 Frontend Development
+
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,nextjs" />
 </p>
 
-### ⚙️ Backend  
+### ⚙️ Backend Development
+
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,python" />
 </p>
 
-### 🗄️ Database  
+### 🗄️ Database
+
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
 </p>
 
-### ☁️ DevOps & Tools  
+### 🤖 AI & Agentic AI
+
 <p>
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,aws,vscode" />
+<img src="https://skillicons.dev/icons?i=python" />
+</p>
+
+- Generative AI & Large Language Models (LLMs)
+- AI Agents & Agentic AI
+- LangChain & LangGraph
+- Model Context Protocol (MCP)
+- Retrieval-Augmented Generation (RAG)
+- Prompt Engineering
+- AI API Integration
+- Multi-Agent Systems
+
+### ☁️ Cloud, DevOps & Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,azure,docker,git,github,linux,vscode,postman" />
 </p>
 
 ---
 
-## 🌐 Portfolio  
+## 🧠 Currently Exploring
 
-🚀 Live Portfolio:  
-👉 https://vishal-portfolio-mu-one.vercel.app/
-
----
-
-## 🤝 Connect With Me  
-
-<p align="center">
-<a href="https://github.com/vishalgupta9792"><img src="https://skillicons.dev/icons?i=github" /></a>
-<a href="YOUR_LINKEDIN_PUBLIC_URL"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
-</p>
+- Building Autonomous AI Agents
+- Multi-Agent Workflows
+- LLM-powered Applications
+- AI Workflow Automation
+- LangGraph Agent Orchestration
+- MCP-based Tool Integration
+- RAG-based AI Applications
 
 ---
 
+## 🚀 Featured Projects
 
-## 📊 GitHub Analytics  
-
-<p align="center">
-
-<img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=vishalgupta9792&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" />
-
-<img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=vishalgupta9792&layout=compact&theme=radical&hide_border=true" />
-
-</p>
-
-<p align="center">
-
-<img width="60%" src="https://streak-stats.demolab.com?user=vishalgupta9792&theme=radical&hide_border=true" />
-
-</p>
+| Project | Description | Technology |
+|---|---|---|
+| 🌐 Online Auction Platform | Full Stack Auction Application | MERN Stack |
+| 👁️ Eye Gesture Control | Gesture-based Computer Control | Python, OpenCV |
+| ♻️ Digital Waste Management | Waste Management Web Application | React |
+| 🤖 AI Applications | Intelligent AI-powered solutions | Python, LLMs |
 
 ---
 
-## 👀 Profile Views  
+## 🌐 Portfolio
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=vishalgupta9792&label=Profile%20Views&color=blueviolet&style=flat" />
-</p>
+<div align="center">
+
+<a href="https://vishal-portfolio-mu-one.vercel.app/">
+<img src="https://img.shields.io/badge/Visit-My_Portfolio-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+<a href="https://github.com/vishalgupta9792">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
+</a>
+
+</div>
 
 ---
 
-## 🐍 Contribution Snake  
+## 🤝 Connect With Me
 
-![Snake animation](https://github.com/vishalgupta9792/vishalgupta9792/blob/output/github-contribution-grid-snake.svg)
+<div align="center">
+
+<a href="https://github.com/vishalgupta9792">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="YOUR_LINKEDIN_PUBLIC_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vishalgupta9792&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishalgupta9792&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=vishalgupta9792&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 GitHub Contribution Snake
+
+<div align="center">
+
+<img src="https://github.com/vishalgupta9792/vishalgupta9792/blob/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Building the Future with Code, AI & Innovation.
+
+**Thanks for visiting my profile! 🚀**
+
+</div>
